@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<head>
+<title>Sprawdzenie danych Twoje nazwisko</title>
+<meta charset="utf-8">
+</head>
+<body>
+<div style="color:red;font-size:50px;">
+<script language="JavaScript">
+
+var a, b, c;
+
+do {
+    var liczba1 = prompt("Podaj pierwszy bok:");
+    a = parseFloat(liczba1);
+}
+while (!(a > 0));
+
+do {
+    var liczba2 = prompt("Podaj drugi bok:");
+    b = parseFloat(liczba2);
+}
+while (!(b > 0));
+
+do {
+    var liczba3 = prompt("Podaj trzeci bok:");
+    c = parseFloat(liczba3);
+}
+while (!(c > 0));
+
+while (!(a + b > c && a + c > b && b + c > a)) {
+    alert("Z podanych boków nie można zbudować trójkąta. Podaj boki ponownie.");
+
+    do {
+        a = parseFloat(prompt("Podaj pierwszy bok:"));
+    }
+    while (!(a > 0));
+
+    do {
+        b = parseFloat(prompt("Podaj drugi bok:"));
+    }
+    while (!(b > 0));
+
+    do {
+        c = parseFloat(prompt("Podaj trzeci bok:"));
+    }
+    while (!(c > 0));
+}
+
+
+document.write("Bok a = " + a.toFixed(2) + " cm<br>");
+document.write("Bok b = " + b.toFixed(2) + " cm<br>");
+document.write("Bok c = " + c.toFixed(2) + " cm<br>");
+
+</script>
+</div>
+</body>
+</html>
